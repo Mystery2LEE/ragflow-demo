@@ -105,14 +105,22 @@ final_score = original_score + (rerank_score * 0.3)
 
 ## 📸 데모 화면
 
-### Step 1: 문서 파싱
-![Step 1](docs/images/step1.png)
+### Step 1: 문서 파싱 (DeepDoc)
+<img src="docs/images/step1-parsing_1.png" width="45%" /> <img src="docs/images/step1-parsing_2.png" width="45%" />
 
-### Step 2: 하이브리드 검색
-![Step 2](docs/images/step2.png)
+*DeepDoc Vision 기반 문서 파싱 - 표, 레이아웃 인식 및 청킹 결과*
 
-### Step 3: LLM 답변 생성
-![Step 3](docs/images/step3.png)
+### Step 2: 하이브리드 검색 & 리랭킹
+<img src="docs/images/step2-hybrid_search_1.png" width="45%" /> <img src="docs/images/step2-hybrid_search_2.png" width="45%" />
 
-### Step 4: 시스템 한계
-![Step 4](docs/images/step4.png)
+*BM25(60%) + Vector(40%) 하이브리드 검색 및 Cross-Encoder 리랭킹*
+
+### Step 3: LLM 답변 생성 & 출처 표시
+<img src="docs/images/step3-generation_1.png" width="45%" /> <img src="docs/images/step3-generation_2.png" width="45%" />
+
+*OpenAI/Gemini 기반 답변 생성 및 PDF 페이지 출처 추적*
+
+### Step 4: 시스템 한계 및 개선 방향
+<img src="docs/images/step4-limitation.png" width="70%" />
+
+*RAGFlow의 처리 속도, 메모리 확장성, 복잡한 질문 처리 한계 분석*
